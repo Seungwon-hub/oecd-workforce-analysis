@@ -1,12 +1,12 @@
 # Global Workforce Modeling for South Korea
 
-데이터사이언스 수업 팀 프로젝트 (Team 4, 5인, 2025.03–2025.06) · 이화여자대학교
+데이터사이언스 수업 팀 프로젝트 (Team 4, 5인, 2025.03–2025.06)
 
 World Bank **World Development Indicators(WDI)**의 선진국 17개국·11년(2011–2021) 교육·보건·인구·고용 지표로 고용 구조를 설명하는 회귀 모델을 만들고, 중요 변수를 기준으로 한국과 상위 국가를 비교해 정책 시사점을 도출했습니다.
 
 ![feature importance](results/feature_importance.png)
 
-## My Role (김승원)
+## My Role
 
 | 담당 | 내용 | 노트북 |
 |---|---|---|
@@ -94,7 +94,3 @@ oecd-workforce-analysis/
 ## Data Source
 
 World Bank, *World Development Indicators* (CC BY 4.0)
-
-## Team
-
-박혜린 · 이은주 · 김승원 · 조승연 · 박지은
